@@ -1,0 +1,79 @@
+:root {
+    --bg_color: rgb(15, 15, 15);
+    --primary: rgba(255, 255, 255, 1);
+    --seconday: rgba(255, 255, 255, 0.1);
+    --outlines: solid rgba(255, 255, 255, 0.15) 2px;
+    --headings: rgb(255, 255, 255, 0.8);
+    --success: rgb(53, 255, 184);
+}
+
+body {
+    background-color: var(--bg_color);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Courier New', Courier, monospace;
+
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--seconday);
+    color: var(--primary);
+    margin-top: 150px;
+    border-radius: 15px;
+    border: var(--outlines);
+
+    height: 450px;
+    width: 400px;
+}
+
+.container h2 {
+    font-size: 40px;
+    color: var(--headings)
+}
+
+.container input {
+
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--bg_color);
+    color: var(--primary);
+    padding: 10px;
+    border-radius: 5px;
+    border: var(--outlines);
+    margin-top: 15px;
+    width: 250px;
+}
+
+.container button {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: var(--bg_color);
+    padding: 10px;
+    border-radius: 5px;
+    border: solid rgba(255, 255, 255, 1) 1px;
+    margin-top: 25px;
+    width: 250px;
+
+    color: white;
+}
+
+.container input:hover,
+.container button:hover {
+
+    transform: translateY(-3px);
+    transform: scale(1.1);
+    transition: all 0.2s ease;
+    filter: brightness(1.1);
+    border: solid var(--success) 1px;
+    color: var(--success);
+}
